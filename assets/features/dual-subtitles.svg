@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="ترجمة مزدوجة - Dual Subtitles">
+<rect width="360" height="300" rx="28" fill="#113a48"/>
+<circle cx="180" cy="102" r="62" fill="#e8252c"/>
+<g transform="translate(180 102)"><rect x="-38" y="-26" width="76" height="20" rx="6" fill="#ffffff"/><rect x="-28" y="4" width="56" height="20" rx="6" fill="#ffe45e"/></g>
+<text x="180" y="212" text-anchor="middle" font-size="34" font-weight="800" fill="#ffffff" font-family="Segoe UI,Tahoma,Arial,sans-serif">ترجمة مزدوجة</text>
+<text x="180" y="246" text-anchor="middle" font-size="21" font-weight="700" fill="#35c4e8" font-family="Segoe UI,Tahoma,Arial,sans-serif">Dual Subtitles</text>
+<text x="180" y="276" text-anchor="middle" font-size="18" fill="#b9d6de" font-family="Segoe UI,Tahoma,Arial,sans-serif">الأصلي والمترجم فوق الفيديو</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="حظر الإعلانات - Ad Blocking">
+<rect width="360" height="300" rx="28" fill="#113a48"/>
+<circle cx="180" cy="102" r="62" fill="#e8252c"/>
+<g transform="translate(180 102)"><path d="M0 -38 L32 -26 V4 C32 24 18 34 0 40 C-18 34 -32 24 -32 4 V-26 Z" fill="#ffffff"/><path d="M-14 -14 L14 16 M14 -14 L-14 16" stroke="#e8252c" stroke-width="9" stroke-linecap="round"/></g>
+<text x="180" y="212" text-anchor="middle" font-size="34" font-weight="800" fill="#ffffff" font-family="Segoe UI,Tahoma,Arial,sans-serif">حظر الإعلانات</text>
+<text x="180" y="246" text-anchor="middle" font-size="21" font-weight="700" fill="#35c4e8" font-family="Segoe UI,Tahoma,Arial,sans-serif">Ad Blocking</text>
+<text x="180" y="276" text-anchor="middle" font-size="18" fill="#b9d6de" font-family="Segoe UI,Tahoma,Arial,sans-serif">إيقاف الإعلانات لا تسريعها</text>
+</svg>

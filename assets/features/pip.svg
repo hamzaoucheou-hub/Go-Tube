@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="نافذة منبثقة - Picture-in-Picture">
+<rect width="360" height="300" rx="28" fill="#113a48"/>
+<circle cx="180" cy="102" r="62" fill="#e8252c"/>
+<g transform="translate(180 102)"><rect x="-40" y="-28" width="80" height="56" rx="8" fill="none" stroke="#ffffff" stroke-width="7"/><rect x="2" y="2" width="34" height="24" rx="5" fill="#ffffff"/><path d="M14 8 L24 14 L14 20 Z" fill="#e8252c"/></g>
+<text x="180" y="212" text-anchor="middle" font-size="34" font-weight="800" fill="#ffffff" font-family="Segoe UI,Tahoma,Arial,sans-serif">نافذة منبثقة</text>
+<text x="180" y="246" text-anchor="middle" font-size="21" font-weight="700" fill="#35c4e8" font-family="Segoe UI,Tahoma,Arial,sans-serif">Picture-in-Picture</text>
+<text x="180" y="276" text-anchor="middle" font-size="18" fill="#b9d6de" font-family="Segoe UI,Tahoma,Arial,sans-serif">الفيديو يكمل عند الخروج</text>
+</svg>

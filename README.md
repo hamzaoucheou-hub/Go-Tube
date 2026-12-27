@@ -1,8 +1,32 @@
-# GoTube
+<p align="center">
+  <img src="assets/banner.svg" alt="GoTube — تعلّم اللغات من الفيديو" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/icon.svg" alt="أيقونة GoTube" width="120">
+</p>
+
+<h1 align="center">GoTube</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-2.0-e8252c" alt="الإصدار 2.0">
+  <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="أندرويد 8.0 أو أحدث">
+  <img src="https://img.shields.io/badge/licence-MIT-113a48" alt="رخصة MIT">
+  <img src="https://img.shields.io/badge/الواجهة-عربية-35c4e8" alt="واجهة عربية">
+</p>
 
 تطبيق أندرويد لتعلّم اللغات من الفيديو: ترجمة مزدوجة عائمة فوق فيديوهات يوتيوب والمسلسلات، مع حفظ الكلمات ومزامنتها مع AnkiDroid وستريك يومي.
 
 An Android app for learning languages from video: floating dual subtitles over YouTube and series videos, word saving with AnkiDroid sync, and a daily learning streak.
+
+<p align="center">
+  <img src="assets/features/dual-subtitles.svg" alt="ترجمة مزدوجة" width="160">
+  <img src="assets/features/ankidroid.svg" alt="مزامنة AnkiDroid" width="160">
+  <img src="assets/features/streak.svg" alt="ستريك يومي" width="160">
+  <img src="assets/features/pip.svg" alt="نافذة منبثقة PiP" width="160">
+  <img src="assets/features/ad-blocking.svg" alt="حظر الإعلانات" width="160">
+  <img src="assets/features/arabic.svg" alt="واجهة عربية" width="160">
+</p>
 
 > **تنبيه:** GoTube مشروع مستقل، غير تابع ليوتيوب أو غوغل وغير معتمد منهما.
 > **Disclaimer:** GoTube is an independent project, not affiliated with or endorsed by YouTube or Google.
