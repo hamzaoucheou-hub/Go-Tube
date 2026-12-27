@@ -123,6 +123,34 @@ public class ExploreActivity extends Activity {
         col.addView(card("🌐 تصفح الويب",
                 "شاهد فيديوهات المواقع الأخرى بترجمة مزدوجة من ترجمة الصفحة نفسها، واقرأ الصفحات مترجمة.",
                 v -> showWeb("https://www.google.com/")));
+        // Upstream Linami 1.13.2: YouTube videos by level/topic
+        // in Explore, adapted as curated searches opening here.
+        col.addView(section("🎓 فيديوهات يوتيوب حسب المستوى والموضوع"));
+        String[][] topics = {
+                {"🌱 مبتدئ — محادثة يومية",
+                        "english conversation for beginners with subtitles"},
+                {"🌿 متوسط — قصص ومحادثات",
+                        "english listening practice intermediate story subtitles"},
+                {"🌳 متقدم — محاضرات ونقاشات",
+                        "english advanced listening lecture subtitles"},
+                {"🎵 أغانٍ بكلماتها",
+                        "english songs with lyrics subtitles"},
+                {"📰 أخبار مبسطة",
+                        "english news for learners subtitles"},
+                {"🎬 مشاهد من أفلام ومسلسلات",
+                        "english movie scenes with subtitles learn english"},
+        };
+        for (String[] t : topics) {
+            final String q = t[1];
+            col.addView(card(t[0],
+                    "يفتح بحث يوتيوب هنا في Explore بترجمة مزدوجة.",
+                    v -> {
+                        try {
+                            showWeb("https://www.youtube.com/results?search_query="
+                                    + URLEncoder.encode(q, "UTF-8"));
+                        } catch (Exception ignored) {}
+                    }));
+        }
         List<String[]> recent = recent();
         if (!recent.isEmpty()) {
             col.addView(section("الفيديوهات الأخيرة"));

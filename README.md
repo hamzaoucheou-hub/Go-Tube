@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="GoTube — تعلّم اللغات من الفيديو" width="100%">
+  <img src="assets/banner.svg" alt="Sublingo — تعلّم اللغات من الفيديو" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/icon.svg" alt="أيقونة GoTube" width="120">
+  <img src="assets/icon.svg" alt="أيقونة Sublingo" width="120">
 </p>
 
-<h1 align="center">GoTube</h1>
+<h1 align="center">Sublingo</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.2-e8252c" alt="الإصدار 2.2">
+  <img src="https://img.shields.io/badge/version-2.3-e8252c" alt="الإصدار 2.3">
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="أندرويد 8.0 أو أحدث">
   <img src="https://img.shields.io/badge/licence-MIT-113a48" alt="رخصة MIT">
   <img src="https://img.shields.io/badge/الواجهة-عربية-35c4e8" alt="واجهة عربية">
@@ -28,10 +28,12 @@ An Android app for learning languages from video: floating dual subtitles over Y
   <img src="assets/features/arabic.svg" alt="واجهة عربية" width="160">
 </p>
 
-> **تنبيه:** GoTube مشروع مستقل، غير تابع ليوتيوب أو غوغل وغير معتمد منهما.
-> **Disclaimer:** GoTube is an independent project, not affiliated with or endorsed by YouTube or Google.
+> **تنبيه:** Sublingo مشروع مستقل، غير تابع ليوتيوب أو غوغل وغير معتمد منهما.
+> **Disclaimer:** Sublingo is an independent project, not affiliated with or endorsed by YouTube or Google.
 
 ## الميزات / Features
+
+- **جديد في 2.3:** إعادة تسمية التطبيق إلى **Sublingo** (كان GoTube) دون تغيير أي ميزة، ودمج تحسينات Linami 1.13.2 القابلة للنقل: تقويم تقدم شهري في تفاصيل الستريك، فيديوهات يوتيوب حسب المستوى والموضوع في Explore، واستئناف الترجمة فور انتهاء الإعلان.
 
 - **ترجمة مزدوجة عائمة** فوق الفيديو مع اختيار سطر الترجمة (الأصلي/المترجم/كلاهما) وألوان قابلة للتخصيص بعجلة ألوان.
 - **مزامنة CC مع يوتيوب** في الاتجاهين: إيقاف ترجمة يوتيوب يخفي ترجمة التطبيق وتشغيلها يعيدها (مفتاح «مزامنة CC مع يوتيوب» في الإعدادات).
@@ -45,7 +47,7 @@ An Android app for learning languages from video: floating dual subtitles over Y
 
 ## التثبيت / Install
 
-يوزَّع GoTube كملف APK خارج Google Play:
+يوزَّع Sublingo كملف APK خارج Google Play:
 
 1. حمّل أحدث `gotube-*.apk` من صفحة **Releases** في هذا المستودع.
 2. اسمح بتثبيت التطبيقات من مصدر التحميل عند طلب أندرويد ذلك.
@@ -55,16 +57,16 @@ An Android app for learning languages from video: floating dual subtitles over Y
 
 ## الكود والبناء / Source & build
 
-هذا المستودع يحتوي كود الإضافات (hooks) وسكربتات التصحيح (patch scripts) التي تُبنى بها نسخ GoTube، لا مشروع Gradle الأصلي الكامل: GoTube بُني بتعديل تطبيق مفتوح المصدر، والنسخ الحالية تُنتج بتصحيح APK قائم وإضافة كلاسات جديدة. تفاصيل البناء في [docs/BUILD_AR.md](docs/BUILD_AR.md)، وسجل التغييرات في [CHANGELOG.md](CHANGELOG.md).
+هذا المستودع يحتوي كود الإضافات (hooks) وسكربتات التصحيح (patch scripts) التي تُبنى بها نسخ Sublingo، لا مشروع Gradle الأصلي الكامل: Sublingo بُني بتعديل تطبيق مفتوح المصدر، والنسخ الحالية تُنتج بتصحيح APK قائم وإضافة كلاسات جديدة. تفاصيل البناء في [docs/BUILD_AR.md](docs/BUILD_AR.md)، وسجل التغييرات في [CHANGELOG.md](CHANGELOG.md).
 
-This repository contains the hook sources and patch scripts used to build GoTube releases, not a complete original Gradle project: current builds are produced by patching an existing APK and adding new classes.
+This repository contains the hook sources and patch scripts used to build Sublingo releases, not a complete original Gradle project: current builds are produced by patching an existing APK and adding new classes.
 
 ## الأصل والفضل / Credits
 
-GoTube مشتق من مشروع **DualSub Replay** مفتوح المصدر برخصة MIT:
+Sublingo مشتق من مشروع **DualSub Replay** مفتوح المصدر برخصة MIT:
 https://github.com/hoangkien1703/dual-sub-replay
 
-GoTube is derived from the open-source **DualSub Replay** (MIT licence), with a series browser, Arabic localization, streak, CC sync, PiP and other additions.
+Sublingo is derived from the open-source **DualSub Replay** (MIT licence), with a series browser, Arabic localization, streak, CC sync, PiP and other additions.
 
 ## الخصوصية / Privacy
 

@@ -66,6 +66,7 @@ public final class CcSyncHook {
 
     private static volatile Object lastState; // DualSubUiState
     private static String lastYtCc;           // "1" / "0" / null
+    private static boolean lastAd = false;
     private static String lastPath;
     private static Boolean lastAppOff;
     private static long guardUntil = 0L;
@@ -255,10 +256,14 @@ public final class CcSyncHook {
             + "else if(cc==='0')window.__gotubeCcWasOn=false;"
             + "var fs=document.fullscreenElement?'1':'0';"
             + "var sh=location.pathname.indexOf('/shorts/')===0?'1':'0';"
+            // Upstream Linami 1.13.2 (#556): report ad state so
+            // caption state is re-read from scratch after an ad.
+            + "var ad=(p&&p.classList&&p.classList.contains('ad-showing'))"
+            + "||document.querySelector('.ytp-ad-player-overlay')?'1':'0';"
             + "var vid='';try{vid=new URLSearchParams(location.search)"
             + ".get('v')||'';}catch(e){}"
-            + "return cc+fs+sh+'|'+location.pathname+'|'+vid;"
-            + "}catch(e){return 'u00||';}})()";
+            + "return cc+fs+sh+ad+'|'+location.pathname+'|'+vid;"
+            + "}catch(e){return 'u000||';}})()";
 
     private static String toggleJs(boolean on) {
         return "(function(){try{"
@@ -351,8 +356,15 @@ public final class CcSyncHook {
         String cc = v.substring(0, 1);
         ytFullscreen = v.charAt(1) == '1';
         ytShorts = v.charAt(2) == '1';
-        String path = v.length() > 4 ? v.substring(4) : ""; // path|vid
+        boolean ad = v.length() > 3 && v.charAt(3) == '1';
+        String path = v.length() > 5 ? v.substring(5) : ""; // path|vid
         if (!sync || ytShorts) return;
+        // Captions restart right after an ad (upstream #556):
+        // state read during the ad may belong to the ad, so
+        // forget it and re-apply the video's own CC state.
+        if (lastAd && !ad) lastYtCc = null;
+        lastAd = ad;
+        if (ad) return;
         if (!path.equals(lastPath)) {
             // New video (2.0): apply its initial CC state too, so
             // entering a video with YouTube CC off hides the app

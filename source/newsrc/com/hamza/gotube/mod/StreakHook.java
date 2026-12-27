@@ -466,7 +466,7 @@ public final class StreakHook {
                         new AlertDialog.Builder(activity)
                                 .setTitle("🔥 تذكير الستريك")
                                 .setMessage("حتى لا تفقد سلسلة تعلمك اليومية، "
-                                        + "يرسل GoTube تنبيهاً في المساء إذا لم "
+                                        + "يرسل Sublingo تنبيهاً في المساء إذا لم "
                                         + "تتعلم بعد في ذلك اليوم. اسمح بالإشعارات "
                                         + "ليصلك التذكير. يمكنك إيقافه لاحقاً من "
                                         + "زر «تفاصيل الستريك والتذكير» في القائمة الجانبية.")
@@ -558,6 +558,7 @@ public final class StreakHook {
             msg.append(done ? "اليوم: تم ✓" : "اليوم: لم يتم بعد")
                     .append('\n');
             msg.append("آخر 7 أيام: ").append(dots).append('\n');
+            msg.append(monthCalendar(days)).append('\n');
             msg.append("يُحتسب اليوم عند: إضافة كلمة/جملة إلى AnkiDroid أو "
                     + "المفضلة، أو مراجعة بطاقة تعليمية، أو مشاهدة فيديو "
                     + "دقيقة كاملة.").append('\n');
@@ -603,5 +604,38 @@ public final class StreakHook {
                     .setNegativeButton("إغلاق", null)
                     .show();
         } catch (Throwable ignored) {}
+    }
+
+    /** Current-month study calendar (upstream Linami 1.13.2
+     *  Progress calendar, adapted to the streak history):
+     *  ● active day, ○ missed/past day, · future day. */
+    private static String monthCalendar(Set<Long> days) {
+        try {
+            LocalDate now = LocalDate.now();
+            LocalDate first = now.withDayOfMonth(1);
+            int length = now.lengthOfMonth();
+            String[] months = {"يناير", "فبراير", "مارس", "أبريل",
+                    "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر",
+                    "أكتوبر", "نوفمبر", "ديسمبر"};
+            StringBuilder sb = new StringBuilder();
+            sb.append("تقويم ").append(months[now.getMonthValue() - 1])
+                    .append(' ').append(now.getYear())
+                    .append(" (● تعلّمت):\n");
+            // Weeks start Monday; pad before the 1st.
+            int pad = first.getDayOfWeek().getValue() - 1;
+            for (int i = 0; i < pad; i++) sb.append("   ");
+            for (int d = 1; d <= length; d++) {
+                long epoch = first.plusDays(d - 1).toEpochDay();
+                String mark = days.contains(epoch) ? "●"
+                        : (d > now.getDayOfMonth() ? "·" : "○");
+                sb.append(mark).append(d);
+                if (d < 10) sb.append(' ');
+                if ((pad + d) % 7 == 0 && d < length) sb.append('\n');
+                else if (d < length) sb.append(' ');
+            }
+            return sb.toString();
+        } catch (Throwable ignored) {
+            return "";
+        }
     }
 }
