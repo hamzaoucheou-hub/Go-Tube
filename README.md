@@ -9,7 +9,7 @@
 <h1 align="center">GoTube</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.1-e8252c" alt="الإصدار 2.1">
+  <img src="https://img.shields.io/badge/version-2.2-e8252c" alt="الإصدار 2.2">
   <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="أندرويد 8.0 أو أحدث">
   <img src="https://img.shields.io/badge/licence-MIT-113a48" alt="رخصة MIT">
   <img src="https://img.shields.io/badge/الواجهة-عربية-35c4e8" alt="واجهة عربية">
@@ -51,7 +51,7 @@ An Android app for learning languages from video: floating dual subtitles over Y
 2. اسمح بتثبيت التطبيقات من مصدر التحميل عند طلب أندرويد ذلك.
 3. ثبّت الملف؛ التحديثات تثبّت فوق النسخة الحالية دون حذف بياناتك.
 
-النسخة الحالية: **2.1** (versionCode 61)، تتطلب أندرويد 8.0 أو أحدث.
+النسخة الحالية: **2.2** (versionCode 62)، تتطلب أندرويد 8.0 أو أحدث.
 
 ## الكود والبناء / Source & build
 

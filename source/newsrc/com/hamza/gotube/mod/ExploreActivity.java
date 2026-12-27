@@ -92,7 +92,20 @@ public class ExploreActivity extends Activity {
     @Override
     protected void onCreate(Bundle saved) {
         super.onCreate(saved);
-        showHome();
+        // Opened from the floating browser button (2.2): jump
+        // straight to that page in Explore's web view.
+        String url = getIntent() == null ? null
+                : getIntent().getStringExtra("url");
+        if (url != null && url.startsWith("http")) showWeb(url);
+        else showHome();
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        String url = intent == null ? null : intent.getStringExtra("url");
+        if (url != null && url.startsWith("http")) showWeb(url);
     }
 
     // ---------- home ----------
